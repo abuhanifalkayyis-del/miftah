@@ -1,12 +1,12 @@
 /* Miftah service worker. Naikkan VERSION setiap kali isi aplikasi diubah. */
-const VERSION="miftah-v1.0.0";
+const VERSION="miftah-v1.0.1";
 const FILES=[
   "./","index.html","app.js","pwa.js","manifest.webmanifest",
-  "fonts/fonts.css",
-  "fonts/amiri-arabic-400-normal.woff2","fonts/amiri-arabic-700-normal.woff2","fonts/amiri-latin-400-normal.woff2",
-  "fonts/alegreya-latin-700-normal.woff2","fonts/alegreya-latin-500-italic.woff2",
-  "fonts/alegreya-sans-latin-400-normal.woff2","fonts/alegreya-sans-latin-500-normal.woff2","fonts/alegreya-sans-latin-700-normal.woff2",
-  "icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png","icons/favicon-32.png"
+  "fonts.css",
+  "amiri-arabic-400-normal.woff2","amiri-arabic-700-normal.woff2","amiri-latin-400-normal.woff2",
+  "alegreya-latin-700-normal.woff2","alegreya-latin-500-italic.woff2",
+  "alegreya-sans-latin-400-normal.woff2","alegreya-sans-latin-500-normal.woff2","alegreya-sans-latin-700-normal.woff2",
+  "icon-192.png","icon-512.png","maskable-512.png","apple-touch-icon.png","favicon-32.png"
 ];
 
 self.addEventListener("install",e=>{

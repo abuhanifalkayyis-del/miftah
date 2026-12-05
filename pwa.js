@@ -35,7 +35,8 @@
   /* Service worker: offline + pembaruan */
   if(!("serviceWorker" in navigator)||location.protocol==="file:")return;
   const toast=$("pwa-update");let reloading=false;
-  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(reloading)return;reloading=true;location.reload()});
+  const hadController=!!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(reloading||!hadController)return;reloading=true;location.reload()});
   addEventListener("load",()=>{
     navigator.serviceWorker.register("sw.js",{scope:"./"}).then(reg=>{
       const offer=w=>{toast.hidden=false;$("pwa-reload").onclick=()=>{w.postMessage("skip")}};

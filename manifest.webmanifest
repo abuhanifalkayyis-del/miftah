@@ -14,17 +14,17 @@
   "theme_color": "#0e5a4a",
   "categories": ["education", "books"],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "screenshots": [
-    { "src": "icons/screen-1.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Hari ini" },
-    { "src": "icons/screen-2.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Pelajaran" }
+    { "src": "screen-1.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Hari ini" },
+    { "src": "screen-2.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Pelajaran" }
   ],
   "shortcuts": [
-    { "name": "Pelajaran", "url": "./#pelajaran", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Baca kitab", "url": "./#kitab", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Latihan", "url": "./#latihan", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Pelajaran", "url": "./#pelajaran", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Baca kitab", "url": "./#kitab", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Latihan", "url": "./#latihan", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }
